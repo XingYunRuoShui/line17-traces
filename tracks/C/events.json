@@ -1,0 +1,32 @@
+[
+  {
+    "frame": 170,
+    "kind": "perfect",
+    "stop": 0,
+    "deltaCm": 19
+  },
+  {
+    "frame": 199,
+    "kind": "depart",
+    "stop": 1,
+    "deltaCm": -3451
+  },
+  {
+    "frame": 390,
+    "kind": "miss",
+    "stop": 1,
+    "deltaCm": 658
+  },
+  {
+    "frame": 535,
+    "kind": "given",
+    "stop": 2,
+    "deltaCm": -67
+  },
+  {
+    "frame": 564,
+    "kind": "partial",
+    "stop": -1,
+    "deltaCm": null
+  }
+]

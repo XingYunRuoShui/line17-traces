@@ -1,0 +1,219 @@
+{
+  "game": "末班车，捎束花",
+  "version": "line17-1.0.0",
+  "format": "line17-trace-v1",
+  "controller": "agent scripted policy, actual simulator steps, no human data",
+  "fps": 30,
+  "resolution": [
+    960,
+    540
+  ],
+  "firstFrame": 0,
+  "source": "state after applying input for the same f, presentation timestamp f/30 seconds",
+  "totalFrames": 3172,
+  "tracks": [
+    {
+      "id": "A",
+      "label": "卡准站牌",
+      "desc": "每站都停进三十五厘米的中心区。",
+      "folder": "tracks/A",
+      "frames": 688,
+      "seconds": 22.933333333333334,
+      "changes": 16,
+      "result": "complete",
+      "delivered": 3,
+      "score": 360,
+      "events": [
+        {
+          "frame": 170,
+          "kind": "perfect",
+          "stop": 0,
+          "deltaCm": 19
+        },
+        {
+          "frame": 199,
+          "kind": "depart",
+          "stop": 1,
+          "deltaCm": -3451
+        },
+        {
+          "frame": 405,
+          "kind": "perfect",
+          "stop": 1,
+          "deltaCm": 19
+        },
+        {
+          "frame": 434,
+          "kind": "depart",
+          "stop": 2,
+          "deltaCm": -4041
+        },
+        {
+          "frame": 658,
+          "kind": "perfect",
+          "stop": 2,
+          "deltaCm": 18
+        },
+        {
+          "frame": 687,
+          "kind": "complete",
+          "stop": -1,
+          "deltaCm": null
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "退回半个车身",
+      "desc": "头一站越线，带速递花未果，慢慢倒回站牌。",
+      "folder": "tracks/B",
+      "frames": 779,
+      "seconds": 25.966666666666665,
+      "changes": 16,
+      "result": "complete",
+      "delivered": 3,
+      "score": 340,
+      "events": [
+        {
+          "frame": 135,
+          "kind": "speed",
+          "stop": 0,
+          "deltaCm": -86
+        },
+        {
+          "frame": 262,
+          "kind": "perfect",
+          "stop": 0,
+          "deltaCm": 13
+        },
+        {
+          "frame": 291,
+          "kind": "depart",
+          "stop": 1,
+          "deltaCm": -3457
+        },
+        {
+          "frame": 499,
+          "kind": "given",
+          "stop": 1,
+          "deltaCm": 111
+        },
+        {
+          "frame": 528,
+          "kind": "depart",
+          "stop": 2,
+          "deltaCm": -3949
+        },
+        {
+          "frame": 749,
+          "kind": "perfect",
+          "stop": 2,
+          "deltaCm": 18
+        },
+        {
+          "frame": 778,
+          "kind": "complete",
+          "stop": -1,
+          "deltaCm": null
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "label": "错过一场电影",
+      "desc": "中途不刹车，从影院门前开过去，只送到两束。",
+      "folder": "tracks/C",
+      "frames": 565,
+      "seconds": 18.833333333333332,
+      "changes": 12,
+      "result": "partial",
+      "delivered": 2,
+      "score": 220,
+      "events": [
+        {
+          "frame": 170,
+          "kind": "perfect",
+          "stop": 0,
+          "deltaCm": 19
+        },
+        {
+          "frame": 199,
+          "kind": "depart",
+          "stop": 1,
+          "deltaCm": -3451
+        },
+        {
+          "frame": 390,
+          "kind": "miss",
+          "stop": 1,
+          "deltaCm": 658
+        },
+        {
+          "frame": 535,
+          "kind": "given",
+          "stop": 2,
+          "deltaCm": -67
+        },
+        {
+          "frame": 564,
+          "kind": "partial",
+          "stop": -1,
+          "deltaCm": null
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "label": "钟停在末班",
+      "desc": "前两站完成，最后一站过早递花，未到站即超时。",
+      "folder": "tracks/D",
+      "frames": 1140,
+      "seconds": 38,
+      "changes": 46,
+      "result": "timeout",
+      "delivered": 2,
+      "score": 240,
+      "events": [
+        {
+          "frame": 274,
+          "kind": "perfect",
+          "stop": 0,
+          "deltaCm": 19
+        },
+        {
+          "frame": 303,
+          "kind": "depart",
+          "stop": 1,
+          "deltaCm": -3451
+        },
+        {
+          "frame": 681,
+          "kind": "perfect",
+          "stop": 1,
+          "deltaCm": 19
+        },
+        {
+          "frame": 710,
+          "kind": "depart",
+          "stop": 2,
+          "deltaCm": -4041
+        },
+        {
+          "frame": 1107,
+          "kind": "range",
+          "stop": 2,
+          "deltaCm": -266
+        },
+        {
+          "frame": 1139,
+          "kind": "timeout",
+          "stop": -1,
+          "deltaCm": null
+        }
+      ]
+    }
+  ],
+  "scene_id": "bay17-evening",
+  "scene_name": "海湾 17 路 · 末班车",
+  "clock": "CFR 30, pts=f/30, post-input"
+}

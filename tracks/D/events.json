@@ -1,0 +1,38 @@
+[
+  {
+    "frame": 274,
+    "kind": "perfect",
+    "stop": 0,
+    "deltaCm": 19
+  },
+  {
+    "frame": 303,
+    "kind": "depart",
+    "stop": 1,
+    "deltaCm": -3451
+  },
+  {
+    "frame": 681,
+    "kind": "perfect",
+    "stop": 1,
+    "deltaCm": 19
+  },
+  {
+    "frame": 710,
+    "kind": "depart",
+    "stop": 2,
+    "deltaCm": -4041
+  },
+  {
+    "frame": 1107,
+    "kind": "range",
+    "stop": 2,
+    "deltaCm": -266
+  },
+  {
+    "frame": 1139,
+    "kind": "timeout",
+    "stop": -1,
+    "deltaCm": null
+  }
+]

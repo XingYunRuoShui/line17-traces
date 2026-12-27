@@ -1,0 +1,44 @@
+[
+  {
+    "frame": 135,
+    "kind": "speed",
+    "stop": 0,
+    "deltaCm": -86
+  },
+  {
+    "frame": 262,
+    "kind": "perfect",
+    "stop": 0,
+    "deltaCm": 13
+  },
+  {
+    "frame": 291,
+    "kind": "depart",
+    "stop": 1,
+    "deltaCm": -3457
+  },
+  {
+    "frame": 499,
+    "kind": "given",
+    "stop": 1,
+    "deltaCm": 111
+  },
+  {
+    "frame": 528,
+    "kind": "depart",
+    "stop": 2,
+    "deltaCm": -3949
+  },
+  {
+    "frame": 749,
+    "kind": "perfect",
+    "stop": 2,
+    "deltaCm": 18
+  },
+  {
+    "frame": 778,
+    "kind": "complete",
+    "stop": -1,
+    "deltaCm": null
+  }
+]

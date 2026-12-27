@@ -1,0 +1,8 @@
+Python 3.12.0  /  FFmpeg 9.0  /  Windows
+$ python verify.py
+FULL: video timestamps and ticket stamps + records
+PASS A  frames=688  edges=16  delivered=3  points=360  complete
+PASS B  frames=779  edges=16  delivered=3  points=340  complete
+PASS C  frames=565  edges=12  delivered=2  points=220  partial
+PASS D  frames=1140  edges=46  delivered=2  points=240  timeout
+PASS 3172 aligned records at 30 Hz with frame stamps
